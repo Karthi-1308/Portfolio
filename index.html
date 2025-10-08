@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karthick D | Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      color: #38bdf8;
+    }
+    nav a {
+      color: #e2e8f0;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+    }
+    .hero h2 {
+      font-size: 2.8rem;
+      margin-bottom: 15px;
+      color: #38bdf8;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #94a3b8;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .section {
+      margin-bottom: 60px;
+    }
+    .section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #38bdf8;
+      border-left: 5px solid #38bdf8;
+      padding-left: 12px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 16px;
+      padding: 25px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .skills .skill {
+      margin: 15px 0;
+    }
+    .skill-name {
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+    .skill-bar {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .skill-level {
+      background: linear-gradient(90deg, #38bdf8, #22d3ee);
+      color: white;
+      padding: 6px;
+      text-align: right;
+      border-radius: 10px;
+      font-size: 0.85rem;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+    .project-card h3 {
+      margin-top: 0;
+      color: #38bdf8;
+    }
+    .project-card p {
+      color: #cbd5e1;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin: 8px;
+      padding: 12px 24px;
+      background: linear-gradient(135deg, #38bdf8, #22d3ee);
+      color: #0f172a;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: transform 0.3s;
+    }
+    .contact a:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 25px;
+      background: #1e293b;
+      text-align: center;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Karthick D</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Hello, I’m Karthick D</h2>
+    <p>Aspiring Full-Stack Developer | AI & Finance Enthusiast</p>
+  </section>
+
+  <main>
+    <section id="about" class="section card">
+      <h2>About Me</h2>
+      <p>
+        I am a <b>Computer Science Engineering student</b> passionate about 
+        <span style="color:#facc15;">Web Development</span>, 
+        <span style="color:#f97316;">Artificial Intelligence</span>, 
+        and <span style="color:#34d399;">Finance</span>. 
+        Currently, I am an intern at <b>FortuMars AI Technologies</b>, contributing to 
+        AI-powered business solutions.
+      </p>
+      <p>
+        My journey also includes exploring <b>compiler design</b>, documenting my 
+        <b>stock market learnings</b>, and focusing on ethical AI development. 
+        I love building responsive, dynamic apps with <b>Vue.js</b>, <b>React</b>, and 
+        <b>JavaScript</b>, aiming to bridge <span style="color:#38bdf8;">technology</span> 
+        with <span style="color:#22d3ee;">business innovation</span>.
+      </p>
+    </section>
+
+    <section id="skills" class="section card skills">
+      <h2>Skills</h2>
+      <div class="skill">
+        <div class="skill-name">HTML</div>
+        <div class="skill-bar"><div class="skill-level" style="width: 90%;">90%</div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-name">CSS</div>
+        <div class="skill-bar"><div class="skill-level" style="width: 85%;">85%</div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-bar"><div class="skill-level" style="width: 75%;">75%</div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-name">Vue.js</div>
+        <div class="skill-bar"><div class="skill-level" style="width: 70%;">70%</div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-name">React</div>
+        <div class="skill-bar"><div class="skill-level" style="width: 60%;">60%</div></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card project-card">
+          <h3>Portfolio Website</h3>
+          <p>A responsive portfolio showcasing my skills and projects.</p>
+        </div>
+        <div class="card project-card">
+          <h3>Task Manager App</h3>
+          <p>A CRUD application for managing daily tasks using Node.js and MongoDB.</p>
+        </div>
+        <div class="card project-card">
+          <h3>Alumni Network Platform</h3>
+          <p>A MERN stack platform connecting students with alumni for jobs and mentorship.</p>
+        </div>
+        <div class="card project-card">
+          <h3>Stock Market Learning Journal</h3>
+          <p>A personal project documenting my learning journey in finance and investments.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section card contact">
+      <h2>Contact Me</h2>
+      <a href="mailto:karthick@example.com">Email</a>
+      <a href="https://www.linkedin.com/in/kishoreshanmugam" target="_blank">LinkedIn</a>
+      <a href="https://github.com/kishore7111" target="_blank">GitHub</a>
+      <a href="Resume.pdf" download>📄 Resume</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Portfolio Website | Designed by Karthick D
+  </footer>
+</body>
+</html>
